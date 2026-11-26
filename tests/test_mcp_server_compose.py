@@ -72,14 +72,18 @@ def test_the_required_variables_come_from_the_env_example():
             # The ops database shares the postgres password, with the same default as the postgres service.
             assert value == "${POSTGRES_PASSWORD:-change-me-postgres}"
             assert re.search(r"^POSTGRES_PASSWORD=\S", ENV_EXAMPLE, re.MULTILINE)
+        elif name == "MASKING_SALT":
+            # Optional: blank means a random salt on each start.
+            assert value == "${MASKING_SALT:-}"
+            assert re.search(r"^MASKING_SALT=\S", ENV_EXAMPLE, re.MULTILINE)
         elif name != "MCP_SERVER_ADDRESS":
             assert value == f"${{{name}}}"
             assert re.search(rf"^{name}=\S", ENV_EXAMPLE, re.MULTILINE), f"{name} is not in .env.example"
 
 
 def test_the_image_test_runs_the_same_variables_as_the_service():
-    # The image test runs without the ops database (optional: the server starts without OPS_DB_URL).
-    assert sorted(it_environment()) == sorted(n for n in compose_environment() if not n.startswith("OPS_DB_"))
+    # The image test runs without the optional ones: the ops database and the masking salt.
+    assert sorted(it_environment()) == sorted(n for n in compose_environment() if not n.startswith("OPS_DB_") and n != "MASKING_SALT")
     assert compose_environment()["MCP_SERVER_ADDRESS"] == "0.0.0.0"
     assert '"MCP_SERVER_ADDRESS", "0.0.0.0"' in IT
 
