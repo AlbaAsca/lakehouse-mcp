@@ -13,3 +13,4 @@ data/
 *.csv.zip
 docs/media/_capture.json
 docs/media/_capture_mcp.json
+evals/results/

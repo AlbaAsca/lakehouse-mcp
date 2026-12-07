@@ -99,5 +99,10 @@ chaos-undo:
 	docker compose start connect
 chaos-table:
 	docker compose run --rm --build --no-deps --entrypoint java mcp-server -Xmx256m -Dloader.main=io.github.albaasca.lakehouse.mcp.ChaosCommand -cp /app/mcp-server.jar org.springframework.boot.loader.launch.PropertiesLauncher $(SCENARIO) --table $(TABLE) --day $(DAY) --percent $(PERCENT)
+# Cheap by default: the subset, at most EVAL_MAX_USD. EVAL_SCOPE=full for all the questions. Needs the stack up with the sample (seed-sample) and the model's API key.
+EVAL_SCOPE ?= subset
+EVAL_MODEL ?=
+EVAL_MAX_USD ?= 0.50
 evals:
-	@echo "$@: not implemented yet, see the board" && exit 1
+	mvn -B -q -pl evals -am -DskipTests package
+	$(if $(EVAL_MODEL),AGENT_MODEL="$(EVAL_MODEL)") java -jar evals/target/evals-*.jar --scope $(EVAL_SCOPE) --model "$(EVAL_MODEL)" --max-usd $(EVAL_MAX_USD)
