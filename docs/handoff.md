@@ -2,7 +2,9 @@
 
 Léelo al empezar una sesión nueva, junto con el panel (`python board/board.py list`). Actualízalo al terminar: corto, solo lo que no está en el panel.
 
-**Actualizado:** 2026-11-08
+**Actualizado:** 2026-12-07
+
+- Evals: T-056 y T-223 hechas (sin commit). `./mk evals` sin probar con modelo real (T-061). `grade_diagnosis` está duplicado en Python y Java (`Grader`).
 
 ## En curso
 - **Versión 0.1.0 (T-175):** primera demo de principio a fin. Alcance: T-097, T-098, T-171, T-172, T-173, T-174, T-141, T-133, T-075, T-113.

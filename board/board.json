@@ -1,6 +1,6 @@
 {
   "project": "lakehouse-mcp",
-  "updated": "2026-11-09T19:41:51+01:00",
+  "updated": "2026-12-07T21:05:42+01:00",
   "columns": [
     {
       "id": "backlog",
@@ -33,14 +33,14 @@
   ],
   "runner": {
     "enabled": true,
-    "state": "working",
-    "current": "T-224",
-    "heartbeat": "2026-11-09T19:41:35+01:00",
-    "message": "desarrollador con T-224",
-    "pid": 13012,
-    "live": "live-T-224-desarrollador-20261109-194135.jsonl",
-    "agent": "desarrollador",
-    "started": "2026-11-09T19:41:35+01:00"
+    "state": "stopped",
+    "current": null,
+    "heartbeat": "2026-12-07T21:00:05+01:00",
+    "message": "Runner parado",
+    "pid": 15648,
+    "live": "live-T-054-tester-20261207-210003.jsonl",
+    "agent": "tester",
+    "started": "2026-12-07T21:00:03+01:00"
   },
   "agents": [
     {
@@ -4309,7 +4309,7 @@
       "id": "T-054",
       "title": "Seguridad: enmascarar user_id para analistas",
       "owner": "desarrollador",
-      "status": "blocked",
+      "status": "review",
       "priority": "alta",
       "estimate_min": 35.0,
       "actual_min": 15.7,
@@ -4321,7 +4321,7 @@
         "T-019"
       ],
       "created": "2026-11-02T11:40:09+01:00",
-      "updated": "2026-11-09T19:41:28+01:00",
+      "updated": "2026-12-07T21:00:04+01:00",
       "started_at": "2026-11-09T19:40:52+01:00",
       "finished_at": "2026-11-09T19:41:13+01:00",
       "log": [
@@ -4419,6 +4419,176 @@
           "t": "2026-11-09T19:41:28+01:00",
           "by": "tester",
           "msg": "BLOCKED: Docker no está disponible (`./mk test MODULE=mcp-server` falla al conectar con el motor), así que no se pueden ejecutar MaskingIT ni McpServerImageIT. La CI de develop está en verde y ningún código depende de `scripts/analysis/t164_probe.py`."
+        },
+        {
+          "t": "2026-11-26T22:51:41+01:00",
+          "by": "consultor",
+          "msg": "26-nov, con Docker: MaskingIT 4/4 y McpServerImageIT 6/6 en verde. El módulo tiene 5 fallos ajenos (muestra nueva de T-010), recogidos en T-226."
+        },
+        {
+          "t": "2026-11-26T22:51:42+01:00",
+          "by": "consultor",
+          "msg": "verificado con contenedores; pendiente T-226"
+        },
+        {
+          "t": "2026-11-26T22:51:53+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-11-26T22:51:56+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-11-27T18:00:03+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-11-27T18:00:07+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-11-28T07:19:21+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-11-28T07:19:24+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-11-28T09:08:06+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-11-28T09:08:07+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-11-29T13:36:47+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-11-29T13:36:48+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-11-29T19:02:18+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-11-29T19:02:22+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-04T09:48:17+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-04T09:48:26+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-04T12:00:03+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-04T12:00:06+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-04T21:00:02+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-04T21:00:05+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-05T09:36:08+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-05T09:36:11+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-06T16:54:15+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-06T16:54:22+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-06T18:00:04+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-06T18:00:07+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-06T19:54:11+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-06T19:54:15+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-06T21:00:02+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-06T21:00:04+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-06T22:54:10+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-06T22:54:11+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        },
+        {
+          "t": "2026-12-07T21:00:02+01:00",
+          "by": "tester",
+          "msg": "verificando"
+        },
+        {
+          "t": "2026-12-07T21:00:04+01:00",
+          "by": "tester",
+          "msg": "agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
         }
       ],
       "rank": 900,
@@ -4468,7 +4638,7 @@
           "summary": "Docker no está disponible (`./mk test MODULE=mcp-server` falla al conectar con el motor), así que no se pueden ejecutar MaskingIT ni McpServerImageIT. La CI de develop está en verde y ningún código de"
         }
       ],
-      "verify_started": "2026-11-09T19:41:14+01:00"
+      "verify_started": "2026-12-07T21:00:02+01:00"
     },
     {
       "id": "T-055",
@@ -4511,30 +4681,79 @@
       "id": "T-056",
       "title": "Evals: ejecutor, corrección automática e informe",
       "owner": "desarrollador",
-      "status": "backlog",
+      "status": "done",
       "priority": "alta",
       "estimate_min": 40.0,
-      "actual_min": null,
+      "actual_min": 4.1,
       "auto": true,
       "manual": null,
       "desc": "Falta la máquina que pase el examen: lanza cada pregunta al agente sobre la muestra sintética, corrige con criterios fijos y da la nota. Por defecto usa el subconjunto barato, se para al alcanzar el presupuesto, y falla con mensaje claro si no hay clave, para no gastar por accidente.\nCómo sabremos si funciona: con un modelo simulado que acierta unas y falla otras, la nota y el detalle pregunta a pregunta son los esperados; sin clave no se llama a la API.\n\n## Técnico\n- evals: EvalRunner sobre LakehouseStack + mcp-server + agent. Correctores number, set, ranking, diagnosis. Salida evals/results/latest.json y resumen en Markdown.\n- Makefile: evals usa EVAL_SCOPE=subset (por defecto) o full; EVAL_MODEL; EVAL_MAX_USD por defecto bajo. ./mk evals lo pueden lanzar los agentes, así que el valor por defecto debe ser barato, sin full por omisión.\n- Tests de la corrección con modelo simulado, en ./mk test (sin clave).",
       "deps": [
         "T-035",
         "T-036",
-        "T-051"
+        "T-051",
+        "T-225"
       ],
       "created": "2026-11-02T11:40:30+01:00",
-      "updated": "2026-11-07T18:15:42+01:00",
-      "started_at": null,
-      "finished_at": null,
+      "updated": "2026-12-07T21:05:39+01:00",
+      "started_at": "2026-12-07T21:03:31+01:00",
+      "finished_at": "2026-12-07T21:05:39+01:00",
       "log": [
         {
           "t": "2026-11-02T11:40:30+01:00",
           "by": "consultor",
           "msg": "creada"
+        },
+        {
+          "t": "2026-11-09T19:41:56+01:00",
+          "by": "runner",
+          "msg": "empieza desarrollador"
+        },
+        {
+          "t": "2026-11-09T19:43:54+01:00",
+          "by": "desarrollador",
+          "msg": "BLOCKED: código y tests de evals escritos pero sin ejecutar porque Docker no responde y no tengo permiso para arrancarlo."
+        },
+        {
+          "t": "2026-11-09T19:43:54+01:00",
+          "by": "desarrollador",
+          "msg": "⚠ 1 comandos denegados: powershell -NoProfile -ExecutionPolicy Bypass -File ..\\docker-start.ps1"
+        },
+        {
+          "t": "2026-11-09T19:43:54+01:00",
+          "by": "runner",
+          "msg": "? permiso solicitado: powershell * (T-225); la tarjeta espera la decisión"
+        },
+        {
+          "t": "2026-11-09T19:43:54+01:00",
+          "by": "runner",
+          "msg": "se reintentará con los permisos resueltos"
+        },
+        {
+          "t": "2026-12-07T21:03:31+01:00",
+          "by": "desarrollador",
+          "msg": "→ En curso"
+        },
+        {
+          "t": "2026-12-07T21:05:39+01:00",
+          "by": "desarrollador",
+          "msg": "Tests de evals en verde. Sin probar de punta a punta con modelo real (T-061); requiere stack arriba con seed-sample. Wiki: ./mk evals, evals/results/, errores del agente aparte de la nota, el tope de gasto necesita los precios AGENT_USD_PER_MILLION_*."
         }
       ],
-      "rank": 900
+      "rank": 900,
+      "runs": [
+        {
+          "agent": "desarrollador",
+          "mode": "work",
+          "at": "2026-11-09T19:43:54+01:00",
+          "min": 2.0,
+          "turns": 29,
+          "tokens": 416321,
+          "cost_usd": 0.35543850000000005,
+          "verdict": "blocked",
+          "summary": "código y tests de evals escritos pero sin ejecutar porque Docker no responde y no tengo permiso para arrancarlo."
+        }
+      ]
     },
     {
       "id": "T-057",
@@ -17965,23 +18184,33 @@
       "id": "T-223",
       "title": "Evals: el ejecutor debe usar el corrector de diagnósticos",
       "owner": "desarrollador",
-      "status": "backlog",
+      "status": "done",
       "priority": "baja",
       "estimate_min": 10.0,
-      "actual_min": null,
+      "actual_min": 0.0,
       "auto": true,
       "manual": null,
       "desc": "Las preguntas de diagnóstico (evals/questions/diagnosis.yaml) se corrigen con grade_diagnosis() de evals/truth/compute_eval_truth.py (sin modelo como juez). El ejecutor de T-056 debe reutilizarlo y leer también el tipo diagnosis. Cómo sabremos si funciona: el informe puntúa las 30 preguntas, incluidos los 12 diagnósticos.",
       "deps": [],
       "created": "2026-11-08T22:19:25+01:00",
-      "updated": "2026-11-08T22:19:25+01:00",
-      "started_at": null,
-      "finished_at": null,
+      "updated": "2026-12-07T21:05:42+01:00",
+      "started_at": "2026-12-07T21:05:40+01:00",
+      "finished_at": "2026-12-07T21:05:42+01:00",
       "log": [
         {
           "t": "2026-11-08T22:19:25+01:00",
           "by": "tester",
           "msg": "creada"
+        },
+        {
+          "t": "2026-12-07T21:05:40+01:00",
+          "by": "desarrollador",
+          "msg": "→ En curso"
+        },
+        {
+          "t": "2026-12-07T21:05:42+01:00",
+          "by": "desarrollador",
+          "msg": "El ejecutor carga las 30 preguntas (12 diagnósticos). grade_diagnosis() está portado a Java en Grader (no se llama al Python): si se cambia uno hay que cambiar el otro. Tests de evals en verde."
         }
       ]
     },
@@ -18036,6 +18265,110 @@
           "summary": "McpServerImageIT ya consulta la vista enmascarada con la clave de analista; no hizo falta tocar código, falta ejecutarlo para confirmar el verde."
         }
       ]
+    },
+    {
+      "id": "T-225",
+      "title": "Solicitud de permiso: powershell *",
+      "owner": "consultor",
+      "status": "human",
+      "priority": "media",
+      "estimate_min": 2,
+      "actual_min": null,
+      "auto": false,
+      "manual": "Abre la tarjeta y pulsa «Conceder» o «Denegar».",
+      "desc": "El agente «desarrollador» necesitaba un comando que no está en su lista de permitidos y se lo bloquearon mientras hacía T-056. No es de solo lectura ni está prohibido, así que lo tiene que validar una persona.\n\nPara qué lo quería: arrancar Docker para ejecutar `./mk test MODULE=evals`\n\nCómo decidir: concede si es seguro repetirlo sin supervisión dentro del proyecto; deniega si escribe fuera, publica, borra o usa la red.\n\n## Técnico\n- Comando: powershell -NoProfile -ExecutionPolicy Bypass -File ..\\docker-start.ps1\n- Patrón que se concedería: powershell *\n- Tarjeta: T-056",
+      "deps": [],
+      "created": "2026-11-09T19:43:54+01:00",
+      "updated": "2026-11-09T19:43:54+01:00",
+      "started_at": null,
+      "finished_at": null,
+      "log": [
+        {
+          "t": "2026-11-09T19:43:54+01:00",
+          "by": "runner",
+          "msg": "creada"
+        }
+      ],
+      "kind": "permiso",
+      "perm": {
+        "pattern": "powershell *",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ..\\docker-start.ps1",
+        "agent": "desarrollador",
+        "task": "T-056",
+        "why": "arrancar Docker para ejecutar `./mk test MODULE=evals`"
+      }
+    },
+    {
+      "id": "T-226",
+      "title": "MCP: cinco tests de contenedores rotos por la nueva muestra sintética",
+      "owner": "desarrollador",
+      "status": "backlog",
+      "priority": "alta",
+      "estimate_min": 40.0,
+      "actual_min": null,
+      "auto": true,
+      "manual": null,
+      "desc": "La muestra sintética cambió en T-010 y los tests de contenedores del servidor MCP siguen esperando la antigua. La CI rápida de develop no los ejecuta, así que no se ve, pero la CI completa de main fallaría.\nCómo sabremos si funciona: ./mk test MODULE=mcp-server en verde.\n\n## Técnico\nLakehouseSessionIT.startsWithoutDownloadingOnceTheExtensionsAreInItsDirectory y theSampleKeepsItsDirtyCasesAndItsPartitions; QualityToolsIT.thePlantedDropIsTheOnlyLowVolumeDay, oneDayAskedForGivesOnlyThatDayJudgedWithTheDaysBefore, theToolAnswersJsonAndReadableErrors (esperaba 3356). Contrastar con evals/truth, no copiar lo que salga. Comprobar si el fallo de datos es de la muestra o del código (el día de caída plantado ya no se detecta).",
+      "deps": [],
+      "created": "2026-11-26T22:51:34+01:00",
+      "updated": "2026-11-26T22:51:41+01:00",
+      "started_at": null,
+      "finished_at": null,
+      "log": [
+        {
+          "t": "2026-11-26T22:51:34+01:00",
+          "by": "consultor",
+          "msg": "creada"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "T-227",
+      "title": "Ronda de aportación: experto",
+      "owner": "experto",
+      "status": "done",
+      "priority": "baja",
+      "estimate_min": 15,
+      "actual_min": 0.1,
+      "auto": true,
+      "manual": null,
+      "desc": "Revisa lo último que se ha cerrado (git log, board/runs/) y señala riesgos o deuda que un senior no dejaría pasar.",
+      "deps": [],
+      "created": "2026-11-26T22:51:53+01:00",
+      "updated": "2026-11-26T22:51:57+01:00",
+      "started_at": "2026-11-26T22:51:53+01:00",
+      "finished_at": "2026-11-26T22:51:57+01:00",
+      "log": [
+        {
+          "t": "2026-11-26T22:51:53+01:00",
+          "by": "runner",
+          "msg": "creada"
+        },
+        {
+          "t": "2026-11-26T22:51:53+01:00",
+          "by": "runner",
+          "msg": "empieza la ronda"
+        },
+        {
+          "t": "2026-11-26T22:51:57+01:00",
+          "by": "experto",
+          "msg": "LIMIT: agente cortado sin mensaje final, se reintentará: iled to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+        }
+      ],
+      "kind": "contrib",
+      "runs": [
+        {
+          "agent": "experto",
+          "mode": "contrib",
+          "at": "2026-11-26T22:51:57+01:00",
+          "min": 0.1,
+          "turns": 1,
+          "tokens": null,
+          "cost_usd": 0,
+          "verdict": "limit"
+        }
+      ]
     }
   ],
   "runners": {
@@ -18044,12 +18377,12 @@
       "current": null,
       "message": "Runner parado (pid muerto)",
       "pid": null,
-      "heartbeat": "2026-11-08T21:33:15+01:00",
+      "heartbeat": "2026-11-26T22:51:57+01:00",
       "enabled": true,
-      "agent": "arquitecto",
-      "started": "2026-11-08T19:49:00+01:00",
-      "live": "live-T-201-arquitecto-20261108-194900.jsonl",
-      "contrib_at": "2026-11-02T11:46:22+01:00",
+      "agent": "experto",
+      "started": "2026-11-26T22:51:53+01:00",
+      "live": "live-T-227-experto-20261126-225153.jsonl",
+      "contrib_at": null,
       "contrib_agent": "investigador"
     },
     "measure": {
@@ -18057,11 +18390,11 @@
       "current": null,
       "message": "Runner parado (pid muerto)",
       "pid": null,
-      "heartbeat": "2026-11-08T23:58:09+01:00",
+      "heartbeat": "2026-11-26T22:51:57+01:00",
       "enabled": true,
-      "agent": "desarrollador",
-      "started": "2026-11-08T23:48:47+01:00",
-      "live": "live-T-054-desarrollador-20261108-234847.jsonl",
+      "agent": "tester",
+      "started": "2026-11-26T22:51:53+01:00",
+      "live": "live-T-054-tester-20261126-225154.jsonl",
       "pause_reason": null
     }
   }
